@@ -14,7 +14,7 @@ This is a Jekyll-based blog and portfolio website featuring:
 
 ## Prerequisites
 
-- **Ruby**: Version 3.4.7 (see `.ruby-version`)
+- **Ruby**: 3.4.7 for local development (`rbenv local` creates an ignored `.ruby-version`)
 - **Bundler**: Ruby dependency manager
 
 ### Setting Up Ruby with rbenv (macOS)
@@ -45,6 +45,10 @@ gem install bundler
 ## Getting Started
 
 ### 1. Install Dependencies
+
+The [GitHub Pages gem](https://pages.github.com/versions/) supplies the site plugins and Jekyll. The current Pages build uses `github-pages` 232 and Jekyll 3.10.0. Keep the plugin list in `_config.yml`.
+
+On macOS, Bundler also installs the [Ruby OpenSSL workaround](https://github.com/ruby/openssl/issues/949) and Faraday retry middleware for local previews. GitHub checks the Gemfile against its preinstalled Linux gems before building the site.
 
 ```bash
 # Install Ruby gems

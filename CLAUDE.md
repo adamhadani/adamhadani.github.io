@@ -10,7 +10,7 @@ This is a **personal portfolio and blog website** built with Jekyll, hosted on G
 
 **Site URL**: https://adamhadani.github.io
 **Repository**: https://github.com/adamhadani/adamhadani.github.io
-**Technology Stack**: Jekyll 4.x + Minimal Mistakes Theme v4.26.2
+**Technology Stack**: Jekyll 3.10.0 + Minimal Mistakes Theme v4.26.2
 
 ---
 
@@ -82,10 +82,6 @@ plugins:
   - jekyll-paginate          # Pagination support for blog
   - jekyll-sitemap           # Auto-generate XML sitemap
   - jekyll-gist              # Embed GitHub gists
-
-# Additional gems
-gem "faraday-retry"          # Faraday v2.0+ retry middleware
-gem "openssl", ">= 3.3.1"    # Ruby 3.4.7 + OpenSSL 3.6 compatibility
 ```
 
 #### Pagination
@@ -169,9 +165,9 @@ main:
 ### 2.3 Gemfile - Ruby Dependency Management
 
 **Current Setup**:
-- Uses GitHub Pages gem `~> 232` (includes Jekyll 4.3+)
-- Specifies compatible jekyll-feed, jekyll-paginate, jekyll-sitemap, jekyll-gist plugins
-- Includes performance fixes: `faraday-retry`, `openssl` (Ruby 3.4.7 compatibility)
+- Uses GitHub Pages gem `~> 232` (includes Jekyll 3.10.0)
+- The Pages gem includes all five plugins enabled in `_config.yml`
+- macOS previews also use `faraday-retry` and the Ruby OpenSSL compatibility fix
 - Platform-specific gems for Windows and JRuby support
 
 **Key Decision**: Uses `github-pages` gem rather than explicit `jekyll` gem - ensures compatibility with GitHub Pages build environment.
@@ -183,7 +179,7 @@ main:
 ```
 
 **Purpose**: Specifies Ruby 3.4.7 for use with rbenv/rvm.
-**Importance**: Ensures consistency across development environments.
+Run `rbenv local 3.4.7` to create this ignored file on a fresh checkout.
 
 ---
 
@@ -419,7 +415,7 @@ Via `github-pages` gem v232 (includes):
 **Automatically Used by GitHub Pages**:
 - Ruby version compatible with `github-pages` gem
 - Bundler to resolve `Gemfile` dependencies
-- Jekyll 4.3+ (via github-pages gem)
+- Jekyll 3.10.0 (via github-pages gem)
 - All specified plugins
 
 ### 7.4 No Custom CI/CD
