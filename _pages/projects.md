@@ -24,7 +24,19 @@ classes: wide
 
 ## Projects
 
-Here you'll find a collection of my technical projects, experiments, and open-source contributions.
+Two projects I built for the time I spend at a keyboard, and some of the tools I work on when I'm writing code.
+
+### SPACE WALKER (Space Katana)
+
+A 12-voice synth plug-in for Mac. I wanted the same instrument to handle a huge, slowly shifting film-score chord and a quick fusion solo. You can hear three of its 69 factory sounds in a short piece, then listen to each part on its own.
+
+[Hear SPACE WALKER and explore the patches]({{ '/music/space-walker/' | relative_url }})
+
+### Artscripture
+
+When I’m learning a solo by ear, it’s usually two seconds of music that keep me busy for half an hour. Artscripture lets me loop that little stretch of a recording and slow it down without changing the pitch. It runs on Mac, iPad and iPhone.
+
+[Get Artscripture on the App Store](https://apps.apple.com/app/artscripture/id6796959423)
 
 ### PromptRomp - Dev Tools for the LLM Generation
 
