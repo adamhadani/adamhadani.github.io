@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "SPACE WALKER, from Blade Runner chords to fusion solos"
+title: "SPACE WALKER brings Blade Runner chords and fusion solos to your keyboard"
 date: 2026-12-20
 permalink: /music/space-walker/
 categories: [music]
@@ -15,6 +15,8 @@ classes: wide
 Give me a big, slow synth sound and I’ll happily spend ten minutes on one chord. Give me a good lead sound and I’ll try to fit ten minutes of notes into the next four bars.
 
 I built **SPACE WALKER** for both of those players. Here’s what happens when you put them in the same room.
+
+[Download for Mac](#mac) · [Get the Windows preview](#windows)
 
 **After Hours** · Three tracks, all played on SPACE WALKER. Headphones are worth it for this one.
 
@@ -50,3 +52,27 @@ This is the patch I’d take to a jam. Play a fast line with the notes overlappi
 For the last D in the clip, I bent up into the note, let it settle, then eased the mod wheel forward. The wheel brings in vibrato and opens the filter, so the note gets brighter as it starts to sing. Try it on **Mirror Cane** too, especially if you like a bit more reed in your sound.
 
 Now go back to the first clip and follow that high E through the bass change. That’s the bit that makes me want to sit down and play it again.
+
+## Download SPACE WALKER for Mac
+{: #mac}
+
+[Mac · SPACE WALKER 0.40.6 (PKG, 28 MB)]({{ '/downloads/space-walker/SPACE-WALKER-0.40.6-macOS-universal.pkg' | relative_url }}){: .btn .btn--inverse }
+
+The installer includes **Audio Unit and VST3** for **macOS 12 or later**, on Apple silicon and Intel. It’s signed with my Apple Developer ID and notarized by Apple. [SHA-256 checksum]({{ '/downloads/space-walker/SPACE-WALKER-0.40.6-macOS-universal.pkg.sha256' | relative_url }})
+
+Quit your music app, run the installer and reopen your session. Add a software instrument track and look for **Katana Audio → SPACE WALKER**. In Ableton Live, use **Settings → Plug-Ins → Rescan** if it hasn’t shown up yet. If your Audio Unit host still can’t see it, restart your Mac once so it can refresh the plug-in list.
+
+## Download the Windows preview
+{: #windows}
+
+[Windows x64 · VST3 preview (ZIP, 5.7 MB)]({{ '/downloads/space-walker/SPACE-WALKER-0.40.6-Windows-x64-Preview.zip' | relative_url }}){: .btn .btn--inverse }
+
+This is an **unsigned preview** for 64-bit Windows. [SHA-256 checksum]({{ '/downloads/space-walker/SPACE-WALKER-0.40.6-Windows-x64-Preview.zip.sha256' | relative_url }})
+
+Close your music app, extract the ZIP and copy the entire `Space Katana.vst3` folder into `C:\Program Files\Common Files\VST3`. Reopen your app and rescan. The ZIP includes a README with more detail.
+
+The Windows preview has the same synth engine and an earlier set of factory sounds. To play the versions you hear above, click **Load** and choose a patch from the included **December Bank** folder. You’ll find all 69 there, including **55 Black Tide** and **64 Late Set**.
+
+---
+
+Start with Last Light. And if you end up playing that one chord for ten minutes, I’d love to hear where it took you.
